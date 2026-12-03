@@ -4,6 +4,48 @@
 
 The same list is in the repo as [`Documentation/BOM.csv`](https://github.com/MakersAsylumPrograms/IS_2026_W52_Cohort09_Team07/blob/main/Documentation/BOM.csv).
 
+| # | Component | Qty | Link | Note |
+|---|---|---|---|---|
+| 1 | ESP32 30 pin dev board (WROOM-32, CP2102) | 1 | [Link](https://probots.co.in/esp32-30-pin-cp2102-development-board.html) | Brain of the platform: reads the joystick, does the maths, drives 6 servos |
+| 2 | ESP32 30 pin GPIO expansion board | 1 | [Link](https://hubtronics.in/esp32-gpio-expansion-board) | Cleaner and safer wiring for 6 servo signals and power |
+| 3 | MG996R metal gear servo | 6 | [Link](https://www.electronicscomp.com/servo-motor) | Rotary actuators, one per leg |
+| 4 | Dual axis analog joystick module (KY-023) | 1 | [Link](https://probots.co.in/joystick-module-dual-axis-xy-breakout-sensor.html) | The controller: sets tilt and movement |
+| 5 | MPU6050 IMU module (GY-521) | 1 | [Link](https://hubtronics.in/gy-521-mpu-6050-gyro-accelerometer-module) | Optional: measures the real tilt of the top plate |
+| 6 | Mean Well LRS-50-5 SMPS, 5V 10A | 1 | [Link](https://electronicscomp.com/smps?order=ASC&page=4&sort=rating) | Powers the servos |
+| 7 | ProMax PTB-1508 screw terminal barrier block | 1 | [Link](https://probots.co.in/promax-ptb-1508-terminal-strip-barrier-block-with-transparent-cover.html) | Splits power to 6 servos and the ESP32 |
+| 8 | KCD1 rocker switch | 1 | [Link](https://www.electronicscomp.com/kcd1-250v-on-off-2pin-rocker-switch) | Main on/off |
+| 9 | PBS-11B 12 mm momentary push button | 1 | [Link](https://www.electronicscomp.com/red-pbs-11b-12mm-2pin-momentary-self-reset-round-plastic-push-button-switch) | Optional reset to centre the platform |
+| 10 | 3 pin power cord, 1.5 m, 10 A | 1 | [Link](https://www.electronicscomp.com/power-cord-for-computer) | Mains input for the power supply |
+| 11 | Male to female jumper wires, 20 cm, pack of 40 | 2 | [Link](https://robu.in/product/20cm-dupont-wire-color-jumper-cable-2-54mm-1p-1p-male-female-40pcs) | Joystick and IMU wiring (available at MA) |
+| 12 | Male header strip 1x40, pack of 3 | 1 | [Link](https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-long-header-strip-pack-of-3/) | Solder joystick, IMU and connectors to the perfboard |
+| 13 | Electrolytic capacitor 1000uF 10V | 5 | [Link](https://www.electronicscomp.com/1000uf-10v-electrolytic-capacitor) | Smooths servo current spikes on the 5V rail |
+| 14 | Silicone wire 18 AWG, 1 m (red and black) | 2 | [Link](https://www.electronicscomp.com/18-to-22-awg) | Power from the supply to the board and servos |
+| 15 | Double sided perfboard 5x7 cm | 1 | [Link](https://robu.in/product/57-cm-universal-pcb-prototype-board-double-sided/) | Holds joystick, IMU and connectors (available at MA) |
+| 16 | USB data cable, 1 m | 1 | [Link](https://www.electronicscomp.com/search?page=1&search=usb+cable) | Programs the ESP32 |
+| 17 | M3 ball link rod | 6 | [Link](https://probots.co.in/m2-stainless-servo-tie-rod-regulator-m3-ball-head-linkage.html) | Links each servo arm to the top plate |
+| 18 | Neodymium disc magnet 10x3 mm | 12 | [Link](https://robomart.com/product/10mm-x-3mm-10x3-mm-neodymium-disc-strong-magnet/) | Attach plane mount and maze to the top plate |
+| 19 | Non slip base feet (3D printed) | 4 |  | Stops the base sliding |
+| 20 | Steel ball 6 mm | 5 |  | Rolls around the maze |
+| 21 | D-01 Base plate (3D printed) | 1 |  | Holds the 6 servo brackets and the electronics |
+| 22 | D-02 Top platform (3D printed) | 1 |  | The moving plate |
+| 23 | D-03 Servo bracket (3D printed) | 6 |  | Holds each servo on the base |
+| 24 | D-04 Electronics enclosure with lid (3D printed) | 1 |  | Covers the ESP32, power board and wiring |
+| 25 | D-05 Controller housing (3D printed) | 1 |  | Holds the joystick |
+| 26 | D-06 Plane mount plate (3D printed) | 1 |  | The model plane snaps on here |
+| 27 | D-07 Maze tray (3D printed) | 1 |  | The maze snaps on here |
+| 28 | D-08 Model plane (3D printed) | 1 |  | Test model for the plane mount |
+| 29 | M4 x 16 bolt and nut set | 24 | [Link](https://probots.co.in/m4x16mm-bolts-and-nuts.html) | Servo to bracket |
+| 30 | M4 hex nut | 24 | [Link](https://probots.co.in/m4x16mm-bolts-and-nuts.html) | Included in the M4x16 sets |
+| 31 | M3 x 16 socket head bolt and nut set, pack of 12 | 1 | [Link](https://robu.in/product/easymech-set-m3-x-16mm-socket-head-cap-allen-bolt-nut-12-pcs/) | Ball joints to the servo arm and top plate |
+| 32 | M3 hex nut | 24 | [Link](https://robu.in/product/easymech-set-m3-x-16mm-socket-head-cap-allen-bolt-nut-12-pcs/) | Included in the M3 sets |
+| 33 | M3 x 10 bolt and nut set, pack of 10 | 3 | [Link](https://www.electronicscomp.com/m3-x-10mm-chhd-bolt-and-nut-set-10-pieces-pack) | Brackets to base, enclosure and general use |
+| 34 | M3 plain washer, pack of 100 | 1 | [Link](https://robu.in/product/easymech-m3-ms-plain-washer-100pcs/) | Spreads load under screw heads |
+| 35 | M3 x 20 brass hex standoff, pack of 18 | 1 | [Link](https://robu.in/product-category/mechanical-parts-and-tools/nuts-bolts-and-spacers/spacer-and-standoff) | Lifts the ESP32 and power board off the base |
+| 36 | Cable ties 200 mm, pack of 10 | 2 | [Link](https://www.electronicscomp.com/200mm-cable-tie-pack-white) | Keeps wires tidy |
+
+<details>
+<summary>CSV (copy / paste)</summary>
+
 ```csv
 Name of the Material/Component,Quantity,Reference Link,Additional Note
 "ESP32 30 pin dev board (WROOM-32, CP2102)",1,https://probots.co.in/esp32-30-pin-cp2102-development-board.html,"Brain of the platform: reads the joystick, does the maths, drives 6 servos"
@@ -43,3 +85,5 @@ M3 hex nut,24,https://robu.in/product/easymech-set-m3-x-16mm-socket-head-cap-all
 "M3 x 20 brass hex standoff, pack of 18",1,https://robu.in/product-category/mechanical-parts-and-tools/nuts-bolts-and-spacers/spacer-and-standoff,Lifts the ESP32 and power board off the base
 "Cable ties 200 mm, pack of 10",2,https://www.electronicscomp.com/200mm-cable-tie-pack-white,Keeps wires tidy
 ```
+
+</details>
